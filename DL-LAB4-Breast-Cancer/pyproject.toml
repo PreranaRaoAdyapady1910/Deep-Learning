@@ -1,0 +1,9 @@
+[project]
+name = "dl-lab4-breast-cancer"
+version = "1.0.0"
+description = "Breast Cancer Wisconsin classification using Decision Tree and Logistic Regression"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

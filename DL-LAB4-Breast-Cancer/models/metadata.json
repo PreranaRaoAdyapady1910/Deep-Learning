@@ -1,0 +1,19 @@
+
+{
+    "project": "Breast Cancer Wisconsin Classification",
+    "dataset": "Breast Cancer Wisconsin",
+    "target_column": "diagnosis",
+    "models": [
+        "Decision Tree",
+        "Logistic Regression"
+    ],
+    "evaluation_metrics": [
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1 Score",
+        "Confusion Matrix"
+    ],
+    "test_size": 0.30,
+    "random_state": 42
+}

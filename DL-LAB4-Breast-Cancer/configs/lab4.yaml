@@ -1,0 +1,24 @@
+seed: 42
+
+data:
+  path: data.csv
+  target_column: diagnosis
+  drop_columns:
+  - id
+  - "Unnamed: 32"
+  test_size: 0.30
+  stratify: true
+  benign_label: B
+  malignant_label: M
+
+models:
+  decision_tree:
+    random_state: 42
+  logistic_regression:
+    max_iter: 1000
+    random_state: 42
+
+results:
+  directory: results
+  metrics_file: model_comparison.csv
+  confusion_matrix_plot: confusion_matrices.png
